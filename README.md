@@ -2,7 +2,7 @@
 
 ### Computer Science Student | Aspiring AI-Powered Software Developer ###
 
-About Me 
+## About Me ##
 
 I'm an aspiring software developer with a strong interest in technology, artificial intelligence, and entrepreneurship.
 
