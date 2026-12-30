@@ -1,6 +1,6 @@
 # **Hi, I'm Eman** 👋
 
-Computer Science Student | Aspiring AI-Powered Software Developer
+###* Computer Science Student | Aspiring AI-Powered Software Developer *###
 
 About Me 
 
