@@ -6,7 +6,7 @@ About Me
 
 I'm an aspiring software developer with a strong interest in technology, artificial intelligence, and entrepreneurship.
 
-Currently,I'm building my foundation in software development and programming, with an interest in building scalable applications and technology-driven products. I enjoy exploring how technology works, understanding real-world problems, and discovering how software can solve them.
+Currently, I'm building my foundation in software development and programming, with an interest in building scalable applications and technology-driven products. I enjoy exploring how technology works, understanding real-world problems, and discovering how software can solve them.
 
 * 🌱 Learning HTML, CSS and JavaScript
 * 🤖 Exploring AI and AI-assisted development
