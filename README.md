@@ -20,4 +20,8 @@ Focus Areas
 * Problem-Solving
 * Technology & Entrepreneurship
 
+Long-Term Direction
+
+Software Engineering → AI-Powered Applications → Product Development → Entrepreneurship
+
 Learn. Build. Experiment. Improve.
