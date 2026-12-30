@@ -8,7 +8,7 @@ I’m currently learning Full-Stack Development and exploring Artificial Intelli
 * 🤖 Exploring AI and AI-assisted development
 * 💻 Building projects and developing practical skills
 * 🎯 Working towards becoming a Full-Stack Developer
-* 🚀 Long-term goal: Building innovative software products and exploring tech entrepreneurship.
+* 🚀 Long-term goal: Building innovative software products and exploring tech entrepreneurship
 
 My Current Focus
 
