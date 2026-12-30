@@ -30,4 +30,4 @@ I enjoy exploring how technology works, understanding real-world problems, and d
 
 **Software Engineering → AI-Powered Applications → Product Development → Entrepreneurship**
 
-Learn. Build. Experiment. Improve.
+> "Learn. Build. Experiment. Improve."
