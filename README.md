@@ -2,7 +2,7 @@ Hi, I'm Eman 👋
 
 Computer Science Student | Aspiring AI-Powered Software Developer
 
-I’m currently learning Full-Stack Development and exploring Artificial Intelligence.
+Building my foundation in software development, with an interest in building scalable applications and technology-driven products.
 
 * 🌱 Learning HTML, CSS and JavaScript
 * 🤖 Exploring AI and AI-assisted development
@@ -10,8 +10,14 @@ I’m currently learning Full-Stack Development and exploring Artificial Intelli
 * 🎯 Working towards becoming a Full-Stack Developer
 * 🚀 Long-term goal: Building innovative software products and exploring tech entrepreneurship
 
-My Current Focus
+Focus Areas
 
-Web Development | Programming Fundamentals | AI | Problem Solving
+* Software Engineering
+* Full-Stack Development
+* Artificial Intelligence
+* AI Integration
+* Software Product Development
+* Problem-Solving
+* Technology & Entrepreneurship
 
 Learn. Build. Experiment. Improve.
