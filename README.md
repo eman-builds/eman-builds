@@ -14,7 +14,7 @@ Currently, I'm building my foundation in software development and programming, w
 * 🎯 Working towards becoming a Full-Stack Developer
 * 🚀 Long-term goal: Building innovative software products and exploring tech entrepreneurship
 
-Focus Areas
+## Focus Areas ##
 
 * Software Engineering
 * Full-Stack Development
@@ -24,7 +24,7 @@ Focus Areas
 * Problem-Solving
 * Technology & Entrepreneurship
 
-Long-Term Direction
+## Long-Term Direction ##
 
 Software Engineering → AI-Powered Applications → Product Development → Entrepreneurship
 
