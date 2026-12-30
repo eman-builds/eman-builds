@@ -1,6 +1,6 @@
 Hi, I’m Eman 👋
 
-Aspiring AI-Powered Software Developer
+Computer Science Student | Aspiring AI-Powered Software Developer
 
 I’m currently learning Full-Stack Development and exploring Artificial Intelligence.
 
