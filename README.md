@@ -32,4 +32,4 @@ I enjoy exploring how technology works, understanding real-world problems, and d
 
 > "Learn. Build. Innovate. Repeat."
 
-# 🌟 Thanks for visiting my profile. #
+🌟 Thanks for visiting my profile. 
