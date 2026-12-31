@@ -1,14 +1,14 @@
 # **Hi, I'm Eman** 👋
 
-### Computer Science Student | Aspiring Software Developer | Exploring AI | Future Tech Entrepreneur ###
+### Computer Science Student | Aspiring Software Developer | Exploring AI | Aspiring Tech Entrepreneur ###
 
-> I'm an aspiring software developer passionate about technology, problem-solving, and building useful digital solutions.
+I'm an aspiring software developer passionate about technology, problem-solving, and building useful digital solutions.
 
-> Currently, I'm building my foundation in programming and web development while exploring how Artificial Intelligence can shape the future of software.
+Currently, I'm building my foundation in programming and web development while exploring how Artificial Intelligence can shape the future of software.
 
-> I enjoy understanding how technology works, turning ideas into practical projects, and continuously developing my programming skills.
+I enjoy understanding how technology works, turning ideas into practical projects, and continuously developing my programming skills.
 
-> My long-term vision is to build innovative software products and create technology-driven solutions that solve real-world problems.
+My long-term vision is to build innovative software products and create technology-driven solutions that solve real-world problems.
 
 ## About Me ##
 
