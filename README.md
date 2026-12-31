@@ -36,7 +36,7 @@ My long-term vision is to build innovative software products and create technolo
 
 ### 🤝 Let’s Connect ###
 
-I’m always interested in learning, exploring new technologies, and connecting with people who share an interest in software and innovation.
+I’m always interested in connecting with people who share a passion for software development, technology, and innovation.
 * Email: with.eman009@gmail.com
 * GitHub: @eman-builds⁠￼
 
