@@ -2,13 +2,13 @@
 
 ### Computer Science Student | Aspiring Software Developer | Exploring AI | Future Tech Entrepreneur ###
 
-I'm an aspiring software developer passionate about technology, problem-solving, and building meaningful digital experiences.
+> I'm an aspiring software developer passionate about technology, problem-solving, and building useful digital solutions.
 
-Currently, I'm building my foundation in programming and web development while exploring how Artificial Intelligence can shape the future of software.
+> Currently, I'm building my foundation in programming and web development while exploring how Artificial Intelligence can shape the future of software.
 
-I enjoy understanding how technology works, turning ideas into practical projects, and continuously developing my programming skills.
+> I enjoy understanding how technology works, turning ideas into practical projects, and continuously developing my programming skills.
 
-My long-term vision is to build innovative software products and create technology-driven solutions that solve real-world problems.
+> My long-term vision is to build innovative software products and create technology-driven solutions that solve real-world problems.
 
 ## About Me ##
 
@@ -22,24 +22,23 @@ My long-term vision is to build innovative software products and create technolo
 
 ## Focus Areas ##
 
-* Software Engineering & Development 
+* Software Development 
 * Full-Stack Web Development 
-* AI-Powered Software Solutions 
+* Artificial Intelligence 
+* AI Integration 
 * Software Product Development 
-* System Design & Architecture 
-* Product Strategy & Innovation 
+* Problem Solving 
 * Technology Entrepreneurship 
 
 ## Long-Term Direction ##
 
 **Software Engineering → AI Integration → Product Building → Tech Entrepreneurship**
 
-> "Learn. Build. Innovate. Grow."
-
 🤝 Let’s Connect
 
 I’m always interested in learning, exploring new technologies, and connecting with people who share an interest in software and innovation.
-
 * GitHub: @eman-builds⁠￼
+
+> "Learn. Build. Innovate. Grow."
 
 🌟 Thanks for visiting my profile. 
