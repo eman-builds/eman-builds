@@ -1,6 +1,6 @@
 # **Hi, I'm Eman** 👋
 
-### Computer Science Student | Aspiring AI-Powered Software Developer ###
+### Computer Science Student | Aspiring AI-Powered Software Developer | Future Founder ###
 
 I'm an aspiring software developer with a strong interest in technology, artificial intelligence, and entrepreneurship.
 
@@ -31,3 +31,5 @@ I enjoy exploring how technology works, understanding real-world problems, and d
 **Software Engineering → AI-Powered Applications → Product Development → Entrepreneurship**
 
 > "Learn. Build. Innovate. Repeat."
+
+# 🌟 Thanks for visiting my profile. #
