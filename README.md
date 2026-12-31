@@ -1,34 +1,37 @@
 # **Hi, I'm Eman** 👋
 
-### Computer Science Student | Aspiring AI-Powered Software Developer | Future Founder ###
+### Computer Science Student | Aspiring Software Developer | Exploring AI | Future Tech Entrepreneur ###
 
-I'm an aspiring software developer with a strong interest in technology, artificial intelligence, and entrepreneurship.
+I'm an aspiring software developer passionate about technology, problem-solving, and building meaningful digital experiences.
 
-Currently, I'm building my foundation in software development and programming, with an interest in building scalable applications and technology-driven products. 
+Currently, I'm learning the fundamentals of software development, starting with HTML, CSS, and JavaScript while exploring the possibilities of Artificial Intelligence.
 
-I enjoy exploring how technology works, understanding real-world problems, and discovering how software can solve them.
+I enjoy understanding how technology works, turning ideas into practical projects, and continuously developing my programming skills.
+
+My long-term vision is to build innovative software products and create technology-driven solutions that solve real-world problems.
 
 ## About Me ##
 
-* 🌱 Learning HTML, CSS and JavaScript
-* 🤖 Exploring AI and AI-assisted development
-* 💻 Building projects and developing practical skills
-* 🎯 Working towards becoming a Full-Stack Developer
-* 🚀 Long-term goal: Building innovative software products and exploring tech entrepreneurship
+* 🌱 Currently learning HTML, CSS and JavaScript
+* 💻 Interested in building websites, applications, and software products
+* 🤖 Exploring Artificial Intelligence and AI integration
+* 🧠 Developing problem-solving and programming skills
+* 🚀 Working towards becoming a Full-Stack Software Developer
+* 🎯 Long-term goal: Building innovative technology products
 
 ## Focus Areas ##
 
-* Software Engineering
-* Full-Stack Development
-* Artificial Intelligence
+* Software Development 
+* Web Development
 * AI Integration
-* Software Product Development
-* Problem-Solving
-* Technology & Entrepreneurship
+* Software Architecture 
+* Problem Solving 
+* Product Development 
+* Technology Innovation 
 
 ## Long-Term Direction ##
 
-**Software Engineering → AI-Powered Applications → Product Development → Entrepreneurship**
+**Software Engineering → AI Integration → Product Building → Tech Entrepreneurship**
 
 > "Learn. Build. Innovate. Repeat."
 
