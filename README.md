@@ -12,6 +12,7 @@ My long-term vision is to build innovative software products and create technolo
 
 ## About Me ##
 
+* 🎓 Pursuing Intermediate studies in Computer Science
 * 🌱 Currently learning HTML, CSS and JavaScript
 * 💻 Interested in building websites, applications, and software products
 * 🤖 Exploring Artificial Intelligence and AI integration
