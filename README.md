@@ -34,9 +34,10 @@ My long-term vision is to build innovative software products and create technolo
 
 **Software Engineering → AI Integration → Product Building → Tech Entrepreneurship**
 
-🤝 Let’s Connect
+### 🤝 Let’s Connect ###
 
 I’m always interested in learning, exploring new technologies, and connecting with people who share an interest in software and innovation.
+* Email: with.eman009@gmail.com
 * GitHub: @eman-builds⁠￼
 
 > "Learn. Build. Innovate. Grow."
