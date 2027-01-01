@@ -32,7 +32,7 @@ My long-term vision is to build innovative software products and create technolo
 
 ## Long-Term Direction ##
 
-**Software Engineering → AI Integration → Product Building → Tech Entrepreneurship**
+**Software Development → AI Integration → Product Building → Tech Entrepreneurship**
 
 ### 🤝 Let’s Connect ###
 
